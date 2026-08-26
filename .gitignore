@@ -1,0 +1,20 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PostgreSQL
+*.db
+
+# Power BI temporary files
+*.pbix.autorecover
+
+# System files
+.DS_Store
+Thumbs.db
