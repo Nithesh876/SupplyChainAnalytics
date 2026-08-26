@@ -49,19 +49,23 @@ about:
 # Project Workflow
 
 Raw Dataset
-    ↓
+     ↓
+Data Inspection
+     ↓
 Data Cleaning
-    ↓
+     ↓
 Feature Engineering
-    ↓
-PostgreSQL
-    ↓
+     ↓
+Exploratory Data Analysis
+     ↓
+PostgreSQL Database
+     ↓
 SQL Analysis
-    ↓
+     ↓
 Power BI Dashboard
-    ↓
+     ↓
 Business Insights
-    ↓
+     ↓
 Recommendations
 
 # Data Preparation
@@ -83,17 +87,28 @@ Key feature-engineering steps included:
 
 # Key KPIs
 
-| KPI                        | Value |
-| Total Orders               | 65,752 |
-| Total Customers            | 20,652 |
-| Total Products             | 118 |
-| Total Sales                | $36,784,735.01 |
-| Total Profit               | $3,966,902.97 |
-| Average Order Value        | $559.45 |
-| Average Actual Delivery    | 3.50 days |
+| KPI | Value |
+|---|---:|
+| Total Orders | 65,752 |
+| Total Customers | 20,652 |
+| Total Products | 118 |
+| Total Sales | $36,784,735.01 |
+| Total Profit | $3,966,902.97 |
+| Average Order Value | $559.45 |
+| Average Actual Delivery | 3.50 days |
 | Average Scheduled Delivery | 2.93 days |
-| Average Delivery Gap       | 0.57 days |
-| Late Delivery Rate         | 57.28% |
+| Average Delivery Gap | 0.57 days |
+| Late Delivery Rate | 57.28% |
+
+## Project Highlights
+
+- Analyzed 180,519 order-item records.
+- Built an end-to-end analytics workflow using Python, PostgreSQL, SQL, and Power BI.
+- Engineered delivery, profitability, discount, and order-value features.
+- Performed SQL-based KPI, sales, profit, delivery, and customer analysis.
+- Developed a 3-page interactive Power BI dashboard.
+- Identified delivery reliability as a major operational improvement area.
+- Generated business recommendations based on analytical findings.
 
 # Key Insights
 
@@ -193,11 +208,35 @@ SupplyChainAnalytics/
 │   └── processed/
 │
 ├── documentation/
+│   ├── Customer_Analysis.md
 │   ├── Data_Understanding.md
-│   └── Final_Insights.md
+│   ├── Delivery_Analysis.md
+│   ├── EDA_Report.md
+│   ├── Final_Insights.md
+│   ├── Profit_Analysis.md
+│   └── Sales_Analysis.md
 │
-├── sql/
+├── images/
 │
 ├── notebooks/
+│   ├── 01_Data_Inspection.ipynb
+│   ├── 02_Data_Cleaning.ipynb
+│   └── 03_EDA.ipynb
 │
-└── SupplyChainAnalytics.pbix
+├── powerbi/
+│   └── SupplyChainAnalytics.pbix
+│
+├── presentation/
+│
+├── reports/
+│
+├── sql/
+│   ├── 01_basic_kpis.sql
+│   ├── 02_sales_analysis.sql
+│   ├── 03_profit_analysis.sql
+│   ├── 04_delivery_analysis.sql
+│   └── 05_customer_analysis.sql
+│
+├── .gitignore
+├── README.md
+└── requirements.txt
