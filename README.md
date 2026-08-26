@@ -94,8 +94,8 @@ Key feature-engineering steps included:
 | Total Orders | 65,752 |
 | Total Customers | 20,652 |
 | Total Products | 118 |
-| Total Sales | $36,784,735.01 |
-| Total Profit | $3,966,902.97 |
+| Total Sales | $3,67,84,735.01 |
+| Total Profit | $39,66,902.97 |
 | Average Order Value | $559.45 |
 | Average Actual Delivery | 3.50 days |
 | Average Scheduled Delivery | 2.93 days |
