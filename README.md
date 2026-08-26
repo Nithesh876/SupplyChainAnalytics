@@ -48,25 +48,27 @@ about:
 
 # Project Workflow
 
-Raw Dataset
-     ↓
-Data Inspection
-     ↓
-Data Cleaning
-     ↓
-Feature Engineering
-     ↓
-Exploratory Data Analysis
-     ↓
-PostgreSQL Database
-     ↓
-SQL Analysis
-     ↓
-Power BI Dashboard
-     ↓
-Business Insights
-     ↓
-Recommendations
+The project follows the following end-to-end data analytics workflow:
+
+**1. Raw Dataset**  
+↓  
+**2. Data Inspection**  
+↓  
+**3. Data Cleaning**  
+↓  
+**4. Feature Engineering**  
+↓  
+**5. Exploratory Data Analysis**  
+↓  
+**6. PostgreSQL Database**  
+↓  
+**7. SQL Analysis**  
+↓  
+**8. Power BI Dashboard**  
+↓  
+**9. Business Insights**  
+↓  
+**10. Business Recommendations**
 
 # Data Preparation
 
@@ -199,8 +201,9 @@ Provides analysis of:
 
 ![Dashboard 3](images/dashboard_page3.png)
 
-# Project Structure
+## Project Structure
 
+```text
 SupplyChainAnalytics/
 │
 ├── data/
@@ -217,6 +220,9 @@ SupplyChainAnalytics/
 │   └── Sales_Analysis.md
 │
 ├── images/
+│   ├── dashboard_page1.png
+│   ├── dashboard_page2.png
+│   └── dashboard_page3.png
 │
 ├── notebooks/
 │   ├── 01_Data_Inspection.ipynb
